@@ -1,0 +1,18 @@
+candleLight_fw  
+Happy-Hare  
+klipper                           
+KlipperScreen          
+klippy-env  
+mainsail-config  
+moonraker-env        
+printer_data
+probe_accuracybak
+crowsnest 
+katapult   https://github.com/Arksine/katapult
+Klipper-Adaptive-Meshing-Purging  https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging.git
+klipper_z_calibration https://github.com/protoloft/klipper_z_calibration.git
+mainsail
+moonraker  
+moonraker-timelapse
+probe_accuracy https://github.com/KiloQubit/probe_accuracy
+sonar
